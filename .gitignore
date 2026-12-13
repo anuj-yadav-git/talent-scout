@@ -1,0 +1,24 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Runtime caches & generated outputs
+cache/
+outputs/
+
+# Assessment PDF or private docs
+*.pdf

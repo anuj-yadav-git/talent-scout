@@ -1,0 +1,52 @@
+{
+  "summary": "Analysed 33 Software Engineer posting(s) in Austin (us). Salary disclosure is 85% (28 non-predicted posting(s)); median pay is USD 151,650.",
+  "insights": [
+    {
+      "statement": "Active demand shows 33 relevant posting(s) across 31 unique employer(s) in Austin.",
+      "confidence": "High",
+      "n_postings": 33,
+      "evidence": "total_postings=33, unique_employers=31, 7d_share=36%"
+    },
+    {
+      "statement": "Disclosed non-predicted compensation centers at USD 151,650 median (IQR USD 135,000-170,000) across 28 posting(s).",
+      "confidence": "High",
+      "n_postings": 28,
+      "evidence": "disclosed=28/33 (85%), median=151,650"
+    },
+    {
+      "statement": "Most requested capabilities are Python (54%), Java (36%), Go (36%).",
+      "confidence": "High",
+      "n_postings": 33,
+      "evidence": "Python=18/33, Java=12/33, Go=12/33"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": "USD 135,000-170,000",
+    "top_skills": [
+      "Python",
+      "Java",
+      "Go",
+      "AWS",
+      "PostgreSQL"
+    ]
+  },
+  "hiring_outlook": "Hard to fill",
+  "outlook_reason": "Heuristic proxy (demand-side only, no candidate supply data): high active volume (33 postings, 36% in last 7d) with 3.7 avg skills/posting.",
+  "run_notes": {
+    "questions_asked": [
+      "Which specific Engineer discipline are you hiring for (e.g., Software, Data, Mechanical)?",
+      "Should we focus on a specific city in Texas (e.g., Austin or Dallas) or search the whole region?",
+      "What seniority level are you targeting (Junior, Mid, Senior, or Any)?"
+    ],
+    "answers": [
+      "Software",
+      "Austin",
+      "Senior"
+    ],
+    "postings_analysed": 33,
+    "assumptions": [],
+    "retries": 0,
+    "errors": []
+  }
+}

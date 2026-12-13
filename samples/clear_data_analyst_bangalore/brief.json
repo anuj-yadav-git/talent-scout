@@ -1,0 +1,44 @@
+{
+  "summary": "Analysed 32 Data Analyst posting(s) in Bangalore (in). Salary disclosure is 53% (17 non-predicted posting(s)); median pay is INR 1,325,000.",
+  "insights": [
+    {
+      "statement": "Active demand shows 32 relevant posting(s) across 29 unique employer(s) in Bangalore.",
+      "confidence": "High",
+      "n_postings": 32,
+      "evidence": "total_postings=32, unique_employers=29, 7d_share=38%"
+    },
+    {
+      "statement": "Disclosed non-predicted compensation centers at INR 1,325,000 median (IQR INR 11.0-17.0 LPA) across 17 posting(s).",
+      "confidence": "High",
+      "n_postings": 17,
+      "evidence": "disclosed=17/32 (53%), median=1,325,000"
+    },
+    {
+      "statement": "Most requested capabilities are SQL (88%), Python (75%), Power BI (31%).",
+      "confidence": "High",
+      "n_postings": 32,
+      "evidence": "SQL=28/32, Python=24/32, Power BI=10/32"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": "INR 11.0-17.0 LPA",
+    "top_skills": [
+      "SQL",
+      "Python",
+      "Power BI",
+      "Tableau",
+      "Excel"
+    ]
+  },
+  "hiring_outlook": "Hard to fill",
+  "outlook_reason": "Heuristic proxy (demand-side only, no candidate supply data): high active volume (32 postings, 38% in last 7d) with 3.5 avg skills/posting.",
+  "run_notes": {
+    "questions_asked": [],
+    "answers": [],
+    "postings_analysed": 32,
+    "assumptions": [],
+    "retries": 0,
+    "errors": []
+  }
+}
